@@ -1,6 +1,6 @@
 # EventBank Accounts
 
-The Accounts microservice of [EventBank](https://github.com/marcelo-roman/eventbank-platform). It owns bank accounts: opening, deposits, withdrawals, closing, its side of every transfer, and the charges of card purchases. Each account is an event-sourced aggregate; no balance is stored anywhere.
+The Accounts microservice of [EventBank](https://github.com/marceloroman-labs/eventbank-platform). It owns bank accounts: opening, deposits, withdrawals, closing, its side of every transfer, and the charges of card purchases. Each account is an event-sourced aggregate; no balance is stored anywhere.
 
 ## Domain
 
@@ -53,7 +53,7 @@ Commands answer with the new stream version, so a client can wait until the read
 
 ## Messages
 
-Consumes `CustomerApproved`, `DebitAccount`, `CreditAccount`, `RefundAccount` and `ChargeAccount`. Publishes `AccountOpened`, `AccountClosed`, `AccountDebited`, `AccountDebitDeclined`, `AccountCredited`, `AccountCreditDeclined`, `AccountRefunded`, `AccountCharged` and `AccountChargeDeclined`, all from [eventbank-contracts](https://github.com/marcelo-roman/eventbank-contracts). Integration messages are produced by a subscription on the event store, so a message goes out if and only if its event was stored.
+Consumes `CustomerApproved`, `DebitAccount`, `CreditAccount`, `RefundAccount` and `ChargeAccount`. Publishes `AccountOpened`, `AccountClosed`, `AccountDebited`, `AccountDebitDeclined`, `AccountCredited`, `AccountCreditDeclined`, `AccountRefunded`, `AccountCharged` and `AccountChargeDeclined`, all from [eventbank-contracts](https://github.com/marceloroman-labs/eventbank-contracts). Integration messages are produced by a subscription on the event store, so a message goes out if and only if its event was stored.
 
 ## Running
 
@@ -65,7 +65,7 @@ dotnet run --project src/EventBank.Accounts.Api   # http://localhost:5101
 dotnet test
 ```
 
-To run it together with everything else, use [eventbank-platform](https://github.com/marcelo-roman/eventbank-platform).
+To run it together with everything else, use [eventbank-platform](https://github.com/marceloroman-labs/eventbank-platform).
 
 ## License
 
